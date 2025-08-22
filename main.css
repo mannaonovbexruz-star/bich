@@ -1,0 +1,204 @@
+*{
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ota{
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    width: 1400px;
+    margin: 0 auto;
+    gap: 100px;
+}
+.bola{
+    display: flex;
+    width: 240px;
+    height: 240px;
+    border: 1px solid rgba(0, 0, 0, 1);
+    border-radius: 8px;
+    background-color: rgba(153, 93, 181, 1);
+    
+}
+
+.nevara{
+    width: 50px;
+    height: 50px;
+    box-sizing: border-box;
+    border: 1px solid rgba(0, 0, 0, 1);
+    border-radius: 8px;
+    background: rgba(247, 148, 31, 1);
+
+}
+.bola:nth-child(1){
+    gap: 8px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+
+
+}
+.bola:nth-child(2){
+    flex-direction: column;
+    gap: 8px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+
+
+}
+.bola:nth-child(3){ 
+  justify-content: end;
+    gap: 10px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+
+
+}
+.bola:nth-child(4){
+    gap: 40px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+
+
+}
+.bola:nth-child(5){
+    gap: 8px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+
+
+}
+.bola:nth-child(6){
+  justify-content: end;
+    gap: 10px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+
+
+}
+.bola:nth-child(7){
+    justify-content: center;
+    gap: 8px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+
+
+}
+.bola:nth-child(8){
+    justify-content: center;
+    gap: 40px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+
+
+}
+.bola:nth-child(9){
+    justify-content: baseline;
+    gap: 8px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+justify-content: flex-start;
+align-items: flex-start;
+gap: 8;
+padding: 8px;
+}
+.bola:nth-child(10){
+    justify-content: baseline;
+    gap: 8px;
+    width: 240px;
+    height: 240px;
+    display: flex;
+    align-items: end;
+    padding: 8px;
+
+}
+.bola:nth-child(11){
+    justify-content: baseline;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    padding: 8px;
+}
+.bola:nth-child(12){
+    gap: 30px;
+    justify-content: center;
+        justify-content: baseline;
+    gap: 30px;
+    /* flex */
+width: 240px;
+height: 240px;
+/* Автолейаут */
+display: flex;
+flex-direction: row;
+gap: 8;
+padding: 8px;
+}
+
+ 
